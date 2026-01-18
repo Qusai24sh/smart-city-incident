@@ -1,0 +1,5 @@
+# environment files
+server/.env
+
+# node
+node_modules/
